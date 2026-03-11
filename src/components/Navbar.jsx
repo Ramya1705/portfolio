@@ -23,13 +23,13 @@ const Navbar = () => {
 
     return (
         <nav
-            className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 ${isScrolled ? 'py-3 bg-slate-950/90 backdrop-blur-md border-b border-slate-800' : 'bg-transparent py-4 md:py-6'
+            className={`fixed top-0 left-0 right-0 w-full z-50 transition-all duration-300 ${isScrolled ? 'py-2 bg-slate-950/90 backdrop-blur-md border-b border-slate-800' : 'bg-transparent py-3 md:py-4'
                 }`}
         >
-            <div className="section-container px-4 md:px-8 flex justify-between items-center max-w-6xl mx-auto">
+            <div className="w-full px-4 md:px-8 flex justify-between items-center max-w-6xl mx-auto">
 
                 {/* Logo */}
-                <a href="#" className="font-mono text-xl font-bold tracking-tight text-slate-100 flex items-center gap-1">
+                <a href="#" className="font-mono text-lg font-bold tracking-tight text-slate-100 flex items-center gap-1">
                     <span className="text-sky-400 font-light">&lt;</span>
                     RamyaM
                     <span className="text-indigo-400 font-light">/&gt;</span>
@@ -62,10 +62,10 @@ const Navbar = () => {
 
                 {/* Mobile Menu Button - simple inline style for hiding on desktop */}
                 <button
-                    className="md:hidden text-slate-300 hover:text-sky-400 bg-transparent border-none cursor-pointer p-2"
+                    className="md:hidden text-slate-300 hover:text-sky-400 bg-transparent border-none cursor-pointer p-1"
                     onClick={() => setIsMobileMenuOpen(!isMobileMenuOpen)}
                 >
-                    {isMobileMenuOpen ? <X size={26} /> : <Menu size={26} />}
+                    {isMobileMenuOpen ? <X size={24} /> : <Menu size={24} />}
                 </button>
 
             </div>
